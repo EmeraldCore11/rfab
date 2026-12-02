@@ -1,7 +1,7 @@
 # RFAB Architecture Documentation
 
 **Workstream:** Architecture documentation  
-**Branch:** `Architecture-documentation`  
+**Branch:** Architecture-documentation  
 **Repository:** [EmeraldCore11/rfab](https://github.com/EmeraldCore11/rfab)
 
 ## Document status
@@ -18,6 +18,7 @@
 | React, Vue, Angular adapter specifications v0.1 | Historical drafts | Retained; superseded for current review by v0.2 |
 | React, Vue, Angular adapter specifications v0.2 | Revised drafts | Not approved; not validated starter templates |
 | Generator Requirements Specification v0.1 | Draft | Not approved; no implementation authorization |
+| Generator Technical Design Review v0.1 | Proposed recommendations | Not approved; no implementation authorization |
 | Architecture review v1.0-R | Findings recorded | Review only; does not approve the standard |
 | Cross-adapter architecture review v0.1 | Review complete | Recommendations only; adapter and generator decisions remain unapproved |
 | Proposal-to-reconstruction crosswalk | Working governance aid | Clarifies proposal status; does not approve proposals |
@@ -43,6 +44,7 @@
 - [Acceptance Evidence Guide](ACCEPTANCE_EVIDENCE_GUIDE_v1.0-R.md) — evidence prompts for reviewing architecture adoption.
 - [Cross-Adapter Architecture Review](../reviews/CROSS_ADAPTER_ARCHITECTURE_REVIEW_v0.1.md) — compares the React, Vue, and Angular drafts and records readiness findings.
 - [Generator Requirements Specification v0.1](GENERATOR_REQUIREMENTS_SPECIFICATION_v0.1.md) — proposed universal safety and behavior contract; not implementation authorization.
+- [Generator Technical Design Review v0.1](../reviews/GENERATOR_TECHNICAL_DESIGN_REVIEW_v0.1.md) — proposed language, process-invocation, and managed-file-manifest design; recommendations remain unapproved.
 - [Adapter Specification Template](ADAPTER_SPECIFICATION_TEMPLATE.md) — common documentation contract for framework adapters.
 - [Architecture Refinement Proposal](../proposals/ARCHITECTURE_REFINEMENTS_PROPOSAL.md) — P-01 through P-08 remain unapproved proposals.
 
@@ -83,4 +85,4 @@ If the original ZIP becomes available, compare it with the reconstructed documen
 - Label requirements, recommendations, examples, and unresolved decisions distinctly.
 - Do not infer implementation authorization from documentation approval.
 - Record accepted decisions and affected documents before revising the standard.
-- Do not merge this workstream into `main` without explicit authorization.
+- Do not merge this workstream into main without explicit authorization.
