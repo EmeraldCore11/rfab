@@ -6,7 +6,7 @@ Its purpose is to provide consistent engineering guidance while respecting the c
 
 ## Current project status
 
-**Current workstream:** `Architecture-documentation`  
+**Current workstream:** Architecture-documentation  
 **Current documentation edition:** Reconstructed v1.0-R — draft for review  
 **Approval status:** Not yet approved  
 **Generator status:** Existing starter-kit work is unvalidated; generator implementation is not currently ready to proceed against the reconstructed draft.
@@ -38,6 +38,10 @@ The first adapter specifications are drafts, not approved standards or tested st
 The v0.1 adapter drafts are retained as historical review artifacts. The v0.2 documents are revised drafts, not approved or validated implementations.
 
 The React document deliberately defines React + Vite as a constrained SPA reference target. It does not claim Vite is the universal recommendation for React applications.
+
+## Generator design review
+
+- [Generator Technical Design Review v0.1](docs/reviews/GENERATOR_TECHNICAL_DESIGN_REVIEW_v0.1.md) — compares PowerShell 7, Node.js/TypeScript, and Python; proposes a Windows-safe scaffold invocation contract and a non-destructive RFAB file manifest. All recommendations remain unapproved.
 
 ## Existing technology adapter notes
 
@@ -87,7 +91,7 @@ The exact directory and release organization may evolve through reviewed decisio
 - Keep generator behavior traceable to accepted standards and adapter specifications.
 - Test executable examples and generated projects before claiming they work.
 - Document compatibility, limitations, and migration impacts.
-- Do not merge work into `main` or publish an approved release without the required review and authorization.
+- Do not merge work into main or publish an approved release without the required review and authorization.
 
 ## License and contribution policy
 
