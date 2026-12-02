@@ -33,7 +33,7 @@ The first adapter specifications are drafts, not approved standards or tested st
 - [React Adapter Specification v0.2](docs/architecture/adapters/REACT_ADAPTER_SPECIFICATION_v0.2.md)
 - [Vue Adapter Specification v0.2](docs/architecture/adapters/VUE_ADAPTER_SPECIFICATION_v0.2.md)
 - [Angular Adapter Specification v0.2](docs/architecture/adapters/ANGULAR_ADAPTER_SPECIFICATION_v0.2.md)
-- [Generator Requirements Specification v0.1](docs/architecture/GENERATOR_REQUIREMENTS_SPECIFICATION_v0.1.md)
+- [Generator Requirements Specification v0.2](docs/architecture/GENERATOR_REQUIREMENTS_SPECIFICATION_v0.2.md) — incorporates the accepted technical direction; remaining details are still under review.\n- [Generator Requirements Specification v0.1](docs/architecture/GENERATOR_REQUIREMENTS_SPECIFICATION_v0.1.md) — retained historical draft.
 
 The v0.1 adapter drafts are retained as historical review artifacts. The v0.2 documents are revised drafts, not approved or validated implementations.
 
@@ -41,9 +41,9 @@ The React document deliberately defines React + Vite as a constrained SPA refere
 
 ## Generator design review
 
-- [Generator Technical Design Review v0.1](docs/reviews/GENERATOR_TECHNICAL_DESIGN_REVIEW_v0.1.md) — compares PowerShell 7, Node.js/TypeScript, and Python; proposes a Windows-safe scaffold invocation contract and a non-destructive RFAB file manifest. All recommendations remain unapproved.
+- [Generator Technical Design Review v0.1](docs/reviews/GENERATOR_TECHNICAL_DESIGN_REVIEW_v0.1.md) — comparative technical analysis; its recommended direction was accepted in ADR-GEN-001.
 
-## Existing technology adapter notes
+## Generator design decision\n\n- [ADR-GEN-001 — Initial Generator Technical Direction](docs/architecture/decisions/ADR-GEN-001-generator-technical-direction.md) — accepts the initial technical direction; it does not authorize implementation.\n\n## Existing technology adapter notes
 
 - [React adapter notes](templates/react/README.md)
 - [Vue adapter notes](templates/vue/README.md)
