@@ -14,7 +14,8 @@
 | Project setup guide v1.0-R | Draft for review | Reconstructed guidance |
 | Technology adapter guide v1.0-R | Draft for review | Reconstructed guidance |
 | Universal templates | Draft for review | Reconstructed working templates |
-| React, Vue, Angular adapter notes | Initial draft | Guidance only; not validated starter templates |
+| Adapter specification template | Working template | Defines required adapter documentation; not an approved standard |
+| React, Vue, Angular adapter specifications v0.1 | Research-backed drafts | Not approved; not validated starter templates |
 | Architecture review v1.0-R | Findings recorded | Review only; does not approve the standard |
 | Proposal-to-reconstruction crosswalk | Working governance aid | Clarifies proposal status; does not approve proposals |
 | Acceptance evidence guide | Draft for review | Review aid; not a certification scheme |
@@ -27,8 +28,9 @@
 2. Review the [Universal Architecture Standard v1.0-R](ARCHITECTURE_STANDARD_v1.0-R.md).
 3. Read the [Architecture Review](../reviews/ARCHITECTURE_REVIEW_v1.0-R.md) before planning generator work.
 4. Use the [Project Setup Guide](../PROJECT_SETUP_GUIDE.md) for a new application.
-5. Review the [Technology Adapter Guide](../TECHNOLOGY_ADAPTERS.md) and the framework-specific notes.
-6. Use the universal templates to document each application.
+5. Review the [Technology Adapter Guide](../TECHNOLOGY_ADAPTERS.md).
+6. Review the framework-specific adapter specifications before any adapter implementation.
+7. Use the universal templates to document each application.
 
 ## Supporting documents
 
@@ -36,7 +38,16 @@
 - [Decision Record Template](DECISION_RECORD_TEMPLATE.md) — record consequential architecture choices.
 - [Proposal-to-Reconstruction Crosswalk](PROPOSAL_RECONSTRUCTION_CROSSWALK_v1.0-R.md) — distinguishes reconstructed guidance from unapproved proposal items.
 - [Acceptance Evidence Guide](ACCEPTANCE_EVIDENCE_GUIDE_v1.0-R.md) — evidence prompts for reviewing architecture adoption.
+- [Adapter Specification Template](ADAPTER_SPECIFICATION_TEMPLATE.md) — common documentation contract for framework adapters.
 - [Architecture Refinement Proposal](../proposals/ARCHITECTURE_REFINEMENTS_PROPOSAL.md) — P-01 through P-08 remain unapproved proposals.
+
+## Framework adapter specifications
+
+- [React Adapter Specification v0.1](adapters/REACT_ADAPTER_SPECIFICATION_v0.1.md) — React + TypeScript + Vite SPA candidate.
+- [Vue Adapter Specification v0.1](adapters/VUE_ADAPTER_SPECIFICATION_v0.1.md) — Vue + TypeScript + Vite candidate.
+- [Angular Adapter Specification v0.1](adapters/ANGULAR_ADAPTER_SPECIFICATION_v0.1.md) — Angular CLI + TypeScript candidate.
+
+These documents define candidate reference stacks and acceptance checks. They do not establish tested compatibility or authorize generator implementation.
 
 ## Universal templates
 
@@ -47,7 +58,7 @@
 - [Environment Example](../../templates/universal/.env.example)
 - [Git Ignore Template](../../templates/universal/.gitignore)
 
-## Framework adapter notes
+## Existing framework adapter notes
 
 - [React](../../templates/react/README.md)
 - [Vue](../../templates/vue/README.md)
