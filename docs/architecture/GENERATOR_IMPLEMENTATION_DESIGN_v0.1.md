@@ -343,7 +343,7 @@ The exact JSON Schema and migration policy are still open. The following is a co
   },
   "artifacts": [
     {
-      "id": "r fab.project-profile",
+      "id": "rfab.project-profile",
       "version": "1.0.0",
       "path": "docs/rfab/PROJECT_PROFILE.md",
       "sha256": "<64-character-lowercase-hex>",
