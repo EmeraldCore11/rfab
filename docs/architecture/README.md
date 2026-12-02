@@ -15,7 +15,9 @@
 | Technology adapter guide v1.0-R | Draft for review | Reconstructed guidance |
 | Universal templates | Draft for review | Reconstructed working templates |
 | Adapter specification template | Working template | Defines required adapter documentation; not an approved standard |
-| React, Vue, Angular adapter specifications v0.1 | Research-backed drafts | Not approved; not validated starter templates |
+| React, Vue, Angular adapter specifications v0.1 | Historical drafts | Retained; superseded for current review by v0.2 |
+| React, Vue, Angular adapter specifications v0.2 | Revised drafts | Not approved; not validated starter templates |
+| Generator Requirements Specification v0.1 | Draft | Not approved; no implementation authorization |
 | Architecture review v1.0-R | Findings recorded | Review only; does not approve the standard |
 | Cross-adapter architecture review v0.1 | Review complete | Recommendations only; adapter and generator decisions remain unapproved |
 | Proposal-to-reconstruction crosswalk | Working governance aid | Clarifies proposal status; does not approve proposals |
@@ -40,14 +42,16 @@
 - [Proposal-to-Reconstruction Crosswalk](PROPOSAL_RECONSTRUCTION_CROSSWALK_v1.0-R.md) — distinguishes reconstructed guidance from unapproved proposal items.
 - [Acceptance Evidence Guide](ACCEPTANCE_EVIDENCE_GUIDE_v1.0-R.md) — evidence prompts for reviewing architecture adoption.
 - [Cross-Adapter Architecture Review](../reviews/CROSS_ADAPTER_ARCHITECTURE_REVIEW_v0.1.md) — compares the React, Vue, and Angular drafts and records readiness findings.
+- [Generator Requirements Specification v0.1](GENERATOR_REQUIREMENTS_SPECIFICATION_v0.1.md) — proposed universal safety and behavior contract; not implementation authorization.
 - [Adapter Specification Template](ADAPTER_SPECIFICATION_TEMPLATE.md) — common documentation contract for framework adapters.
 - [Architecture Refinement Proposal](../proposals/ARCHITECTURE_REFINEMENTS_PROPOSAL.md) — P-01 through P-08 remain unapproved proposals.
 
 ## Framework adapter specifications
 
-- [React Adapter Specification v0.1](adapters/REACT_ADAPTER_SPECIFICATION_v0.1.md) — React + TypeScript + Vite SPA candidate.
-- [Vue Adapter Specification v0.1](adapters/VUE_ADAPTER_SPECIFICATION_v0.1.md) — Vue + TypeScript + Vite candidate.
-- [Angular Adapter Specification v0.1](adapters/ANGULAR_ADAPTER_SPECIFICATION_v0.1.md) — Angular CLI + TypeScript candidate.
+- [React Adapter Specification v0.2](adapters/REACT_ADAPTER_SPECIFICATION_v0.2.md) — React + TypeScript + Vite SPA target.
+- [Vue Adapter Specification v0.2](adapters/VUE_ADAPTER_SPECIFICATION_v0.2.md) — Vue + TypeScript + create-vue + Vite target.
+- [Angular Adapter Specification v0.2](adapters/ANGULAR_ADAPTER_SPECIFICATION_v0.2.md) — Angular CLI + TypeScript target.
+- Historical v0.1 adapter drafts remain available alongside these revised drafts.
 
 These documents define candidate reference stacks and acceptance checks. They do not establish tested compatibility or authorize generator implementation.
 
