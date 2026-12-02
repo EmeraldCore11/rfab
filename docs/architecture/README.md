@@ -17,6 +17,7 @@
 | Adapter specification template | Working template | Defines required adapter documentation; not an approved standard |
 | React, Vue, Angular adapter specifications v0.1 | Research-backed drafts | Not approved; not validated starter templates |
 | Architecture review v1.0-R | Findings recorded | Review only; does not approve the standard |
+| Cross-adapter architecture review v0.1 | Review complete | Recommendations only; adapter and generator decisions remain unapproved |
 | Proposal-to-reconstruction crosswalk | Working governance aid | Clarifies proposal status; does not approve proposals |
 | Acceptance evidence guide | Draft for review | Review aid; not a certification scheme |
 | Architecture refinement proposal | Proposed | Discussion only; not approved |
@@ -38,6 +39,7 @@
 - [Decision Record Template](DECISION_RECORD_TEMPLATE.md) — record consequential architecture choices.
 - [Proposal-to-Reconstruction Crosswalk](PROPOSAL_RECONSTRUCTION_CROSSWALK_v1.0-R.md) — distinguishes reconstructed guidance from unapproved proposal items.
 - [Acceptance Evidence Guide](ACCEPTANCE_EVIDENCE_GUIDE_v1.0-R.md) — evidence prompts for reviewing architecture adoption.
+- [Cross-Adapter Architecture Review](../reviews/CROSS_ADAPTER_ARCHITECTURE_REVIEW_v0.1.md) — compares the React, Vue, and Angular drafts and records readiness findings.
 - [Adapter Specification Template](ADAPTER_SPECIFICATION_TEMPLATE.md) — common documentation contract for framework adapters.
 - [Architecture Refinement Proposal](../proposals/ARCHITECTURE_REFINEMENTS_PROPOSAL.md) — P-01 through P-08 remain unapproved proposals.
 
