@@ -1,6 +1,6 @@
 # RFAB Generator Requirements Specification
 
-**Status:** Draft v0.2 — initial technical direction accepted; detailed requirements remain under review  
+**Status:** Draft v0.2 — initial technical direction and first-release scope accepted; detailed requirements remain under review  
 **Version:** 0.2  
 **Date:** 2026-12-02  
 **Scope:** Universal requirements for the future RFAB project generator  
@@ -32,7 +32,7 @@ The generator is an implementation tool, not the authority for RFAB architecture
 - Claiming universal framework compatibility.
 - Modifying the existing starter-kit generator before implementation review and separate authorization.
 
-Whether existing-project adoption is included in the first release remains an open scope decision.
+First-release scope decision: existing-project adoption is included alongside new-project creation. Adoption must begin with read-only assessment and preview, followed by explicit user approval before any writes.
 
 ## 3. Accepted technical direction
 
@@ -111,10 +111,10 @@ These are logical responsibilities, not a mandated folder structure.
 ## 7. User inputs and workflow
 
 The exact user interface is an open design choice. At minimum, the generator must obtain or validate:
-- Operation: create a new project or add RFAB to an existing project, if that operation is included in the release.
+- Operation: create a new project or add RFAB to an existing supported project.
 - Target adapter.
 - Project name and destination for new projects.
-- Existing project path for adoption, if supported.
+- Existing project path for adoption.
 - Package manager choice or detected package manager.
 - Optional framework capabilities (router, state, styling, testing, E2E, SSR where applicable).
 - RFAB artifact set to add.
@@ -331,7 +331,6 @@ A generator release candidate must include:
 ## 18. Open decisions
 
 The following remain unresolved:
-- Whether existing-project adoption is included in the first release or deferred.
 - Exact minimum supported PowerShell 7 version.
 - Exact scaffold invocation and supported version ranges for each adapter.
 - Package manager defaults for new projects.
@@ -346,4 +345,4 @@ The following remain unresolved:
 | Version | Date | Change | Status |
 |---|---|---|---|
 | 0.1 | 2026-12-01 | Initial universal generator requirements draft | Historical draft; retained |
-| 0.2 | 2026-12-02 | Incorporated accepted technical direction from ADR-GEN-001; expanded process-runner, manifest, drift, and safety requirements | Draft; remaining details open; no implementation authorization |
+| 0.2 | 2026-12-02 | Incorporated accepted technical direction from ADR-GEN-001; expanded process-runner, manifest, drift, and safety requirements; first-release adoption scope subsequently accepted | Draft; remaining details open; no implementation authorization |
