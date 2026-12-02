@@ -22,8 +22,20 @@ Do not treat draft documentation as an approved release or assume that documenta
 3. [Architecture Review](docs/reviews/ARCHITECTURE_REVIEW_v1.0-R.md)
 4. [Project Setup Guide](docs/PROJECT_SETUP_GUIDE.md)
 5. [Technology Adapter Guide](docs/TECHNOLOGY_ADAPTERS.md)
+6. [Architecture Documentation Index](docs/architecture/README.md)
 
-## Technology adapters
+## Framework adapter specifications
+
+The first adapter specifications are drafts, not approved standards or tested starter projects:
+
+- [Adapter Specification Template](docs/architecture/ADAPTER_SPECIFICATION_TEMPLATE.md)
+- [React Adapter Specification v0.1](docs/architecture/adapters/REACT_ADAPTER_SPECIFICATION_v0.1.md)
+- [Vue Adapter Specification v0.1](docs/architecture/adapters/VUE_ADAPTER_SPECIFICATION_v0.1.md)
+- [Angular Adapter Specification v0.1](docs/architecture/adapters/ANGULAR_ADAPTER_SPECIFICATION_v0.1.md)
+
+The React document deliberately defines React + Vite as a constrained SPA reference target. It does not claim Vite is the universal recommendation for React applications.
+
+## Existing technology adapter notes
 
 - [React adapter notes](templates/react/README.md)
 - [Vue adapter notes](templates/vue/README.md)
@@ -42,7 +54,6 @@ These are initial guidance documents, not tested starter projects or guarantees 
 
 ## Architecture governance
 
-- [Architecture documentation index](docs/architecture/README.md)
 - [v1.0 source inventory](docs/architecture/V1.0_SOURCE_INVENTORY.md)
 - [Architecture Decision Record template](docs/architecture/DECISION_RECORD_TEMPLATE.md)
 - [Proposal-to-reconstruction crosswalk](docs/architecture/PROPOSAL_RECONSTRUCTION_CROSSWALK_v1.0-R.md)
