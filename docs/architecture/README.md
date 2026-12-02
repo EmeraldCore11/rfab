@@ -17,7 +17,7 @@
 | Adapter specification template | Working template | Defines required adapter documentation; not an approved standard |
 | React, Vue, Angular adapter specifications v0.1 | Historical drafts | Retained; superseded for current review by v0.2 |
 | React, Vue, Angular adapter specifications v0.2 | Revised drafts | Not approved; not validated starter templates |
-| Generator Requirements Specification v0.1 | Draft | Not approved; no implementation authorization |
+| Generator Requirements Specification v0.1 | Historical draft | Retained; superseded for current requirements review by v0.2 |\n| Generator Requirements Specification v0.2 | Draft | Accepted technical direction incorporated; detailed requirements remain open; no implementation authorization |\n| ADR-GEN-001 | Accepted direction | Records accepted initial generator technical direction; does not authorize implementation |
 | Generator Technical Design Review v0.1 | Proposed recommendations | Not approved; no implementation authorization |
 | Architecture review v1.0-R | Findings recorded | Review only; does not approve the standard |
 | Cross-adapter architecture review v0.1 | Review complete | Recommendations only; adapter and generator decisions remain unapproved |
@@ -43,8 +43,8 @@
 - [Proposal-to-Reconstruction Crosswalk](PROPOSAL_RECONSTRUCTION_CROSSWALK_v1.0-R.md) — distinguishes reconstructed guidance from unapproved proposal items.
 - [Acceptance Evidence Guide](ACCEPTANCE_EVIDENCE_GUIDE_v1.0-R.md) — evidence prompts for reviewing architecture adoption.
 - [Cross-Adapter Architecture Review](../reviews/CROSS_ADAPTER_ARCHITECTURE_REVIEW_v0.1.md) — compares the React, Vue, and Angular drafts and records readiness findings.
-- [Generator Requirements Specification v0.1](GENERATOR_REQUIREMENTS_SPECIFICATION_v0.1.md) — proposed universal safety and behavior contract; not implementation authorization.
-- [Generator Technical Design Review v0.1](../reviews/GENERATOR_TECHNICAL_DESIGN_REVIEW_v0.1.md) — proposed language, process-invocation, and managed-file-manifest design; recommendations remain unapproved.
+- [Generator Requirements Specification v0.2](GENERATOR_REQUIREMENTS_SPECIFICATION_v0.2.md) — current draft incorporating accepted technical direction; detailed requirements remain open.\n- [Generator Requirements Specification v0.1](GENERATOR_REQUIREMENTS_SPECIFICATION_v0.1.md) — historical initial draft.\n- [ADR-GEN-001](decisions/ADR-GEN-001-generator-technical-direction.md) — accepted initial technical direction; no implementation authorization.
+- [Generator Technical Design Review v0.1](../reviews/GENERATOR_TECHNICAL_DESIGN_REVIEW_v0.1.md) — comparative technical analysis; its recommended direction is recorded as accepted in ADR-GEN-001.
 - [Adapter Specification Template](ADAPTER_SPECIFICATION_TEMPLATE.md) — common documentation contract for framework adapters.
 - [Architecture Refinement Proposal](../proposals/ARCHITECTURE_REFINEMENTS_PROPOSAL.md) — P-01 through P-08 remain unapproved proposals.
 
