@@ -23,6 +23,7 @@ Do not treat draft documentation as an approved release or assume that documenta
 4. [Project Setup Guide](docs/PROJECT_SETUP_GUIDE.md)
 5. [Technology Adapter Guide](docs/TECHNOLOGY_ADAPTERS.md)
 6. [Architecture Documentation Index](docs/architecture/README.md)
+7. [Cross-Adapter Architecture Review](docs/reviews/CROSS_ADAPTER_ARCHITECTURE_REVIEW_v0.1.md)
 
 ## Framework adapter specifications
 
@@ -55,6 +56,7 @@ These are initial guidance documents, not tested starter projects or guarantees 
 ## Architecture governance
 
 - [v1.0 source inventory](docs/architecture/V1.0_SOURCE_INVENTORY.md)
+- [Cross-Adapter Architecture Review](docs/reviews/CROSS_ADAPTER_ARCHITECTURE_REVIEW_v0.1.md)
 - [Architecture Decision Record template](docs/architecture/DECISION_RECORD_TEMPLATE.md)
 - [Proposal-to-reconstruction crosswalk](docs/architecture/PROPOSAL_RECONSTRUCTION_CROSSWALK_v1.0-R.md)
 - [Acceptance Evidence Guide](docs/architecture/ACCEPTANCE_EVIDENCE_GUIDE_v1.0-R.md)
