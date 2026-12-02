@@ -30,9 +30,12 @@ Do not treat draft documentation as an approved release or assume that documenta
 The first adapter specifications are drafts, not approved standards or tested starter projects:
 
 - [Adapter Specification Template](docs/architecture/ADAPTER_SPECIFICATION_TEMPLATE.md)
-- [React Adapter Specification v0.1](docs/architecture/adapters/REACT_ADAPTER_SPECIFICATION_v0.1.md)
-- [Vue Adapter Specification v0.1](docs/architecture/adapters/VUE_ADAPTER_SPECIFICATION_v0.1.md)
-- [Angular Adapter Specification v0.1](docs/architecture/adapters/ANGULAR_ADAPTER_SPECIFICATION_v0.1.md)
+- [React Adapter Specification v0.2](docs/architecture/adapters/REACT_ADAPTER_SPECIFICATION_v0.2.md)
+- [Vue Adapter Specification v0.2](docs/architecture/adapters/VUE_ADAPTER_SPECIFICATION_v0.2.md)
+- [Angular Adapter Specification v0.2](docs/architecture/adapters/ANGULAR_ADAPTER_SPECIFICATION_v0.2.md)
+- [Generator Requirements Specification v0.1](docs/architecture/GENERATOR_REQUIREMENTS_SPECIFICATION_v0.1.md)
+
+The v0.1 adapter drafts are retained as historical review artifacts. The v0.2 documents are revised drafts, not approved or validated implementations.
 
 The React document deliberately defines React + Vite as a constrained SPA reference target. It does not claim Vite is the universal recommendation for React applications.
 
